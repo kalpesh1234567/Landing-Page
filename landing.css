@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+    
+}
+.hero
+{
+    width:100vw;
+    height:100vh;
+}
+.img
+{
+    width: 100%;
+    height: 100%;
+   background-image: url("developer.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  font-weight:300;
+  color:white;
+}
+h1{
+    font-weight: 300;
+}
+.lgtext
+{
+    font-weight: 400;
+    font-size:60px;
+}
+.text
+{
+    width: 900px;
+    margin: 0px auto;
+   padding-top: 35px;
+   padding-left: 100px;
+}
+.blackbox
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height:150px;
+    background-color: black;
+}
+.blackbox h1{
+    color: white;
+    font-size: 60px;
+    font-weight: 300;
+}
+.blackbox span
+{
+    font-weight: 400;
+    font-size: 96px;
+}
+.service-box
+{
+    display: flex;;
+  
+    width: 100%;
+    height: 600px;
+    justify-content: center;
+    align-items: center;
+   
+}
+.boxes
+{
+margin: 0 30px;
+    width:300px;
+    height: 80%;
+    background-color: #f0f0f0;
+    border-radius: 5px;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.3);
+    transition:0.2sec ease-in-out;
+}
+.boxes:hover
+{
+    transform:scale(1.1);
+    transition:0.2sec ease-in-out;
+}
+
+.boxes .imgweb
+{
+   
+    object-fit: cover;
+    object-position: center;
+}
+.boxes span{
+    text-align: center;
+  padding: 15px;
+}
+.boxes p{
+    margin: 3px;
+    padding:4px;
+    text-align: left;
+}
+.info
+{
+    width: 100vw;
+    height: 300px;
+    display:flex;
+   
+}
+.contact
+{
+    display: flex;
+    flex-direction: column;
+   
+    background-color: #515603;
+    width: 50%;
+    padding: 32px;
+    line-height: 25px;
+
+}
+.contact .aboutme p{
+    padding-top: 10px;
+}
+
+.aboutme
+{
+    background-color: #722300;
+    width: 50%;
+    padding: 32px;
+    line-height: 25px;
+}
+footer
+{
+    background-color: black;
+    width: 100vw;
+    height:80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-transform: uppercase;
+    color: white;
+    font-weight: 300;
+}
+@media (max-width:786px)
+{
+    .hero{
+        min-height: 50vh;
+    }
+}
